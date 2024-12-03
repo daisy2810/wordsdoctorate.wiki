@@ -47,7 +47,7 @@ Graduate students, especially those pursuing master's and doctoral degrees, may 
 ## Avoiding Over-Reliance on Buying Research Papers
 While using programs like Words Docorate can be immensely beneficial, it is vital to avoid being overly reliant on these services. Purchasing research papers should not be considered as a shortcut to avoid learning or developing academic skills. Instead, it should be considered as a resource for enriching the whole learning experience and helping students negotiate the academic demands of their courses.
 
-**Use Papers as Learning Instruments: **Research papers obtained from professional services should be used as instruments for learning. By examining the work, students might get ideas about how to approach a topic, formulate their arguments, and enhance their writing skills.
+**Use Papers as Learning Instruments:** Research papers obtained from professional services should be used as instruments for learning. By examining the work, students might get ideas about how to approach a topic, formulate their arguments, and enhance their writing skills.
 
 **Engage with the substance:** It’s vital to actively engage with the research paper, grasp its substance, and apply the knowledge obtained to future tasks or study. This ensures that the paper complements the student's academic journey rather than acting as a mere substitute for their own work.
 
